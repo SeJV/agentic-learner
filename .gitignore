@@ -1,0 +1,6 @@
+.env
+.al/
+__pycache__/
+*.pyc
+.venv/
+uv.lock
